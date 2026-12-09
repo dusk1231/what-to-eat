@@ -1,0 +1,20 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/pick/pick",
+    "pages/recommend/recommend",
+    "pages/admin/admin"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#1c1e21",
+    "navigationBarTitleText": "今天吃森么",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#141619",
+    "backgroundColorTop": "#1c1e21",
+    "backgroundColorBottom": "#141619"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}
